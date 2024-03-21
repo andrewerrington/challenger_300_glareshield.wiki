@@ -4,7 +4,7 @@ The Master Caution/Warning panel (MCP) is a small panel containing two indicator
 ![master_caution_active_crop](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/da0b4cf2-ee8a-4d6a-883b-ed80a7eba6bc)
 
 ## Dimensions
-From a photo of the panel I we can see that the fascia is approximately 3" wide, and has a sloping top from a height of four Dzus units (4 x 3/8" = 1-1/2") on the inboard edge to three Dzus units (3 x 3/8" = 1-1/8") on the outboard edge. The aperture for the switch/indicator is approximately 1", and the button is approximately 13/16" (21mm).
+From a photo of the panel we can see that the fascia is approximately 3" wide, and has a sloping top from a height of four Dzus units (4 x 3/8" = 1-1/2") on the inboard edge to three Dzus units (3 x 3/8" = 1-1/8") on the outboard edge. The aperture for the switch/indicator is approximately 1", and the button is approximately 13/16" (21mm).
 
 ![master_caution_dims_crop](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/3d433e8b-3862-4258-92ef-b4d2cb8d5cd3)
 
