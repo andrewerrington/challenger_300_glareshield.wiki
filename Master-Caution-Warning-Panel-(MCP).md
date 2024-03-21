@@ -24,3 +24,26 @@ I intended to laser cut the pieces from 1.6mm black acrylic and 3mm MDF and lami
 
 ![mcp_dims](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/e9f7e778-bd36-41da-b49a-5dd18e0102d3)
 
+Note that the hole in the fascia is slightly bigger than the hole in the panel. There is a square moulding on the back of the bezel which fits into the smaller hole, and the bezel itself is filed down until it's only a little bigger than the moulding on the back, thus the bezel fits inside the fascia, but doesn't fall through. The switch is also lifted up by an additional 1mm from the top surface of the panel by a lasercut shim, or as part of the 3D model, otherwise it is recessed too far into the fascia.
+
+![mcp](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/73d2ca7a-c48f-4247-8b83-e25ee865b74f)
+
+# Bill of Materials (BOM)
+The BOM for this panel is fairly simple and can be found in mcp_bom.xls. The source files for this project are included, together with finished files ready for printing/cutting.
+
+# Assembly
+Decide on the lasercut or 3D printed version, and acquire the parts for the panels. Don't forget to mirror the pieces for left and right versions. If building the lasercut version glue the two layers of 1/8" (3mm) MDF together to make the fascia, then use two M3x6 self-tapping screws in the two inboard holes to attach the fascia to the panel and install the 1mm spacer inside the fascia opening. The other two (outboard) holes will be used for the perfboard bracket later.
+
+Position the two switches on the bench, with the connectors away from you, but pointing towards the centre. The left and right switch bezels are identical, but are mounted upside-down relative to each other so that the switch terminals point inboard. Mark the assembly just above the switch _left_ or _right_ and indicate the top of each one.
+
+Disassemble each switch and insert the filing jig into the bezel. Mark the orientation of the jig with the bezel if required. This allows the jig to be re-installed in the same position later if further filing is needed. Clamp the jig and bezel in a vice and file the edges of the bezel away until they are flush with the edge of the jig, without removing any material from the jig itself. Round the corners of each bezel and test fit it into its panel. Test fit the switch retaining ring, which will overhang the edge of the switch panel. Mark the retaining ring and file away some of the edge at the bottom and the sloping top so that it will fit into the aperture in the glare shield panel later. Mark the retaining rings _left_ and _right_. Spray the front face of the bezel with matt black paint. Spray the transparent switch cover lightly with clear matt varnish.
+
+Remove the LED assembly from the switch insert. Remove the two metal prongs from the rear of the switch.
+
+Assemble the LED holder by inserting three red LEDs on the top side of the LED holder (marked with a recessed circle). Solder the LEDs in series and trim the leads. Insert about 15cm of thin wire through the holes in the centre of the LED holder and solder them to each end of the LED chain, noting the colour of wire for positive and negative. Repeat the process for the other side of the LED holder with yellow LEDs. Insert the LED holder into the bezel, routing the wires through the space where the metal prongs were.
+
+Insert the laser-cut opal acrylic into the baffle. Insert the baffle into the switch shroud. Place the decal on top of the baffle and clip the switch cover in place. Install the switch to the rear of the bezel. Solder a piece of wire to each of the switch terminals.
+
+Assemble the perfboard with two resistors, a diode (optional, for switch matrix) and the four-pin and two-pin connector. These are identical for left and right panels, but are installed in and upside-down orientation relative to each other. Insert the perfboard into the perfboard mount, and use two scrap pieces of 3D printing filament to hold the perfboard in place. Solder the two wires for the red LEDs to the perfboard. Solder the two wires for the yellow LEDs to the perfboard. Solder the two wires for the switch to the perfboard.
+
+Attach the perfboard mount to the back of the panel using M3x6 self-tapping screws. The panel is ready to be installed!
