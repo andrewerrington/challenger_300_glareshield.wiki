@@ -17,4 +17,10 @@ The bezel is a lot larger than the original switch, but the actuator is a simila
 
 Inside, I removed the existing LED and 3D printed a baffle for the front of the switch, and a holder for three red LEDs in the top half and three yellow LEDs in the bottom. I laser-etched a decal to go over the front of the baffle, and laser-cut two pieces of opal acrylic to diffuse the LED light. I also spray painted the transparent cover with a light coat of clear matt varnish.
 
-The LEDs are wired in series, with a current-limiting resistor allowing them to be driven from 12V. The switch has an optional diode in series to allow it to work in a switch matrix. 
+The LEDs are wired in series, with a current-limiting resistor allowing them to be driven from 12V. The switch has an optional diode in series to allow it to work in a switch matrix.
+
+## Drawing
+I intended to laser cut the pieces from 1.6mm black acrylic and 3mm MDF and laminate everything together, so I made a DXF drawing in QCAD. Later I decided that it was probably easier to 3D print the entire assembly, so I imported the DXF file into OpenSCAD and extruded the various layers to the correct thickness to make a 3D model.
+
+![mcp_dims](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/e9f7e778-bd36-41da-b49a-5dd18e0102d3)
+
