@@ -29,7 +29,7 @@ Note that the hole in the fascia is slightly bigger than the hole in the panel. 
 ![mcp](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/73d2ca7a-c48f-4247-8b83-e25ee865b74f)
 
 # Bill of Materials (BOM)
-The BOM for this panel is fairly simple and can be found in mcp_bom.xls. The source files for this project are included, together with finished files ready for printing/cutting.
+The BOM for this panel is fairly simple and can be found in [this file](../../blob/main/mcp/mcp_bom.md). The source files for this project are included, together with finished files ready for printing/cutting.
 
 # Assembly
 Decide on the lasercut or 3D printed version, and acquire the parts for the panels. Don't forget to mirror the pieces for left and right versions. If building the lasercut version glue the two layers of 1/8" (3mm) MDF together to make the fascia, then use two M3x6 self-tapping screws in the two inboard holes to attach the fascia to the panel and install the 1mm spacer inside the fascia opening. The other two (outboard) holes will be used for the perfboard bracket later.
