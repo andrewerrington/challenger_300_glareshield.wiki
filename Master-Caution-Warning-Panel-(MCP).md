@@ -60,7 +60,7 @@ Remove the LED assembly from the switch holder. Remove the two metal prongs from
 
 Assemble the LED holder by inserting three red LEDs on the top side of the LED holder (marked with a recessed circle). Solder the LEDs in series and trim the leads. Insert about 15cm of thin wire through the holes in the centre of the LED holder and solder them to each end of the LED chain, noting the colour of wire for positive and negative. Repeat the process for the other side of the LED holder with yellow LEDs. Insert the LED holder into the bezel, routing the wires through the space where the metal prongs were.
 
-Insert the laser-cut opal acrylic into the baffle. Insert the baffle into the switch shroud. Place the decal on top of the baffle and clip the switch cover in place. Install the switch to the rear of the bezel. Solder a piece of wire to each of the switch terminals.
+Insert the laser-cut opal acrylic into the baffle. Insert the baffle into the switch shroud. Place the decal on top of the baffle and clip the switch cover in place. Install the switch to the rear of the bezel. Attach 4.8mm spade connectors to the switch terminals, or solder a piece of wire to them.
 
 Assemble the perfboard with two resistors, a diode (optional, for switch matrix) and the four-pin and two-pin connector. These are identical for left and right panels, but are installed in an upside-down orientation relative to each other. Insert the perfboard into the perfboard mount, and use two scrap pieces of 3D printing filament to hold the perfboard in place. Solder the two wires for the red LEDs to the perfboard. Solder the two wires for the yellow LEDs to the perfboard. Solder the two wires for the switch to the perfboard.
 
