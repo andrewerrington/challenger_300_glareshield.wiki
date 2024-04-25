@@ -58,9 +58,15 @@ Mark the retaining rings _left_ and _right_. Spray the front face of the bezel w
 Remove the LED assembly from the switch holder. Remove the two metal prongs from the rear of the switch holder.
 ![IMG_20240425_174925~2](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/795fe22d-b566-42f7-85ac-686da1974c67)
 
+## LEDs
 Assemble the LED holder by inserting three red LEDs on the top side of the LED holder (marked with a recessed circle). Solder the LEDs in series and trim the leads. Insert about 15cm of thin wire through the holes in the centre of the LED holder and solder them to each end of the LED chain, noting the colour of wire for positive and negative. Repeat the process for the other side of the LED holder with yellow LEDs. Insert the LED holder into the bezel, routing the wires through the space where the metal prongs were.
 
+## Switch front
 Insert the laser-cut opal acrylic into the baffle. Insert the baffle into the switch shroud. Place the decal on top of the baffle and clip the switch cover in place. Install the switch to the rear of the bezel. Attach 4.8mm spade connectors to the switch terminals, or solder a piece of wire to them.
+
+## Circuit board
+The pieces for both left and right assemblies can be cut from either end of one 2x8cm perfboard. 
+![IMG_20240426_100527~2](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/7bfc4767-7311-4a9a-a739-59e713a1e51c)
 
 Assemble the perfboard with two resistors, a diode (optional, for switch matrix) and the four-pin and two-pin connector. These are identical for left and right panels, but are installed in an upside-down orientation relative to each other. Insert the perfboard into the perfboard mount, and use two scrap pieces of 3D printing filament to hold the perfboard in place. Solder the two wires for the red LEDs to the perfboard. Solder the two wires for the yellow LEDs to the perfboard. Solder the two wires for the switch to the perfboard.
 
