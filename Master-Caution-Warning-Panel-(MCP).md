@@ -12,6 +12,7 @@ From a photo of the panel we can see that the fascia is approximately 3" wide, a
 It's fairly easy to fabricate almost any kind of part using 3D printing, laser cutting, and conventional techniques, however, it's often better to find an existing part and adapt it. In this case I evaluated a 33mm square arcade button, and decided it was ideal for this application. They are inexpensive, and easily available. They come apart so that a printed decal can be inserted behind the transparent cover, and they have a switch, a return spring, and a mounting nut.
 
 ![33mm_square_dims](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/185e280d-5d34-4217-b413-0b61453b6c82)
+![IMG_20240425_172503~2](https://github.com/andrewerrington/challenger_300_glareshield/assets/3054284/fc033b05-3315-4d5c-badc-0940c6ba0637)
 
 The bezel is a lot larger than the original switch, but the actuator is a similar size. I couldn't design the panel until I had a sample of the switch, but I decided that that the bezel could be filed down until the switch assembly would fit into the available area of the panel.
 
@@ -32,7 +33,7 @@ Note that the hole in the fascia is slightly bigger than the hole in the panel. 
 The BOM for this panel is fairly simple and can be found in [mcp_bom.md](../blob/master/mcp/mcp_bom.md). The source files for this project are included, together with finished files ready for printing/cutting.
 
 # Assembly
-Decide on the lasercut or 3D printed version, and acquire the parts for the panels. Don't forget to mirror the pieces for left and right versions. If building the lasercut version glue the two layers of 1/8" (3mm) MDF together to make the fascia, then use two M3x6 self-tapping screws in the two inboard holes to attach the fascia to the panel and install the 1mm spacer inside the fascia opening. The other two (outboard) holes will be used for the perfboard bracket later.
+Decide on the lasercut or 3D printed version, and acquire the parts for the panels. Don't forget to mirror the pieces for left and right versions. If building the lasercut version glue the two layers of 1/8" (3mm) MDF together to make the fascia, then use two M3x6 self-tapping screws in the two inboard holes to attach the fascia to the panel and install the 1mm spacer inside the fascia opening. The other two (outboard) holes will be used with M3x8 self-tapping screws for the perfboard bracket later.
 
 Position the two switches on the bench, with the connectors away from you, but pointing towards the centre. The left and right switch bezels are identical, but are mounted upside-down relative to each other so that the switch terminals point inboard. Mark the assembly just above the switch _left_ or _right_ and indicate the top of each one.
 
